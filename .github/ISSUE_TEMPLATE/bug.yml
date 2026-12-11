@@ -1,0 +1,65 @@
+name: Bug
+description: Something that does not work as it should. Same sections as the tsc-issue skill.
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste real commands and their real output. It is ready to fix once it is groomed and moved to Ready on a project.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: Who it hurts and how, today.
+    validations:
+      required: true
+  - type: textarea
+    id: before-after
+    attributes:
+      label: Before and after
+      description: What happens now, and what should happen.
+      value: |
+        Before:
+        After:
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduce
+      description: The steps or commands, and their real output.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: root-cause
+    attributes:
+      label: Root cause
+      description: "`file:line` if known; otherwise say it is not yet known, or label a guess as a hypothesis."
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: The fix, once it is known.
+  - type: textarea
+    id: depends-on
+    attributes:
+      label: Depends on
+      description: What it waits on, and what the fix must not break.
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: open-questions
+    attributes:
+      label: Open questions
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Where it was seen, with dates.

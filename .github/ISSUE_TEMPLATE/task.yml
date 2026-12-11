@@ -1,0 +1,37 @@
+name: Task
+description: Work that changes no behaviour, such as an upgrade, a cleanup or an operational step.
+type: Task
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What goes wrong, or stays harder than it should, until it is done.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+    validations:
+      required: true
+  - type: textarea
+    id: depends-on
+    attributes:
+      label: Depends on
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: open-questions
+    attributes:
+      label: Open questions
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
