@@ -1,0 +1,48 @@
+name: Feature
+description: Something new to build or change. Same sections as the tsc-issue skill.
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write it so someone who was not there can read it and ask about it. It is groomed, and ready to build, once it is on a project and moved to Ready. Cite `file:line`, a command's output or a doc for every claim, and label anything unverified as a hypothesis.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What goes wrong today without this, for someone who was not in the conversation. Give the evidence.
+  - type: textarea
+    id: before-after
+    attributes:
+      label: Before and after
+      description: What a user, consumer or operator meets today, and what they meet once it is done.
+      value: |
+        Before:
+        After:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: The change, specific enough to build.
+  - type: textarea
+    id: depends-on
+    attributes:
+      label: Depends on
+      description: Issues, PRs, decisions or people it waits on, and what it must not break. "Nothing blocks it" is an answer.
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: Checkable outcomes someone else can verify.
+      value: |
+        - [ ]
+  - type: textarea
+    id: open-questions
+    attributes:
+      label: Open questions
+      description: One per line, each with a proposed answer. Delete them from the body as they are answered.
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: The conversation, issue or incident it came from, with dates.
