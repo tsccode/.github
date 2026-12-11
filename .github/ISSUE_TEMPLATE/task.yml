@@ -7,14 +7,18 @@ body:
     attributes:
       label: Why
       description: What goes wrong, or stays harder than it should, until it is done.
-    validations:
-      required: true
+  - type: textarea
+    id: before-after
+    attributes:
+      label: Before and after
+      description: What an operator or consumer meets today, and once it is done.
+      value: |
+        Before:
+        After:
   - type: textarea
     id: what
     attributes:
       label: What
-    validations:
-      required: true
   - type: textarea
     id: depends-on
     attributes:
@@ -25,8 +29,6 @@ body:
       label: Done when
       value: |
         - [ ]
-    validations:
-      required: true
   - type: textarea
     id: open-questions
     attributes:

@@ -11,8 +11,6 @@ body:
     attributes:
       label: Why
       description: What goes wrong today without this, for someone who was not in the conversation. Give the evidence.
-    validations:
-      required: true
   - type: textarea
     id: before-after
     attributes:
@@ -21,15 +19,11 @@ body:
       value: |
         Before:
         After:
-    validations:
-      required: true
   - type: textarea
     id: what
     attributes:
       label: What
       description: The change, specific enough to build.
-    validations:
-      required: true
   - type: textarea
     id: depends-on
     attributes:
@@ -42,8 +36,6 @@ body:
       description: Checkable outcomes someone else can verify.
       value: |
         - [ ]
-    validations:
-      required: true
   - type: textarea
     id: open-questions
     attributes:

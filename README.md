@@ -8,4 +8,4 @@ Org-wide defaults for tsccode repositories. GitHub uses a file here for every re
 
 A repo with its own `.github/ISSUE_TEMPLATE/` folder sees none of these, because GitHub does not merge the two sets. On 2026-12-11 that was tsc-transform (`claude-fix.md`, which its fix runner parses), tsc-support and tbi-support.
 
-The forms set no labels and add no project, since a label a form sets must exist in every repo that uses it and `projects:` needs the filer to have write access. Priority, Effort, the project and Version Target are set while the issue is groomed.
+No field is marked required. GitHub's form schema documents `required` as "Only for public repositories" ([syntax for GitHub's form schema](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema)), and every repo these forms reach is private, so grooming is what catches an empty Why. The forms set no labels and add no project, since a label a form sets must exist in every repo that uses it and `projects:` needs the filer to have write access. Priority, Effort, the project and Version Target are set while the issue is groomed.
